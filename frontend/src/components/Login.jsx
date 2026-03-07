@@ -26,7 +26,7 @@ const Login = () => {
     <div className="auth-page">
       <div className="auth-card glass-card">
         <h2 className="auth-title">Welcome Back</h2>
-        <p className="auth-subtitle">Login to your KodFlex account to continue learning.</p>
+        <p className="auth-subtitle">Login to your LMS account to continue learning.</p>
 
         <form onSubmit={handleSubmit} className="auth-form">
           <div className="input-group">

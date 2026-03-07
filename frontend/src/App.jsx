@@ -17,7 +17,7 @@ function App() {
             <div className="nav-container">
               <Link to="/" className="logo">
                 <span className="logo-icon">🎓</span>
-                <span className="logo-text">KodFlex LMS</span>
+                <span className="logo-text">LMS</span>
               </Link>
 
               <div className="nav-links">
@@ -52,7 +52,7 @@ function App() {
           </main>
 
           <footer className="footer">
-            <p>&copy; 2024 KodFlex Learning. Elevate your skills.</p>
+            <p>&copy; 2024 LMS Academy. Elevate your skills.</p>
           </footer>
         </div>
       </Router>
