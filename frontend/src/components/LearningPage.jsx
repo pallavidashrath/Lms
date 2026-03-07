@@ -3,7 +3,7 @@ import axios from 'axios';
 import { useParams } from 'react-router-dom';
 import { AuthContext } from '../context/AuthContext';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = '';
 
 const LearningPage = () => {
   const { id } = useParams();

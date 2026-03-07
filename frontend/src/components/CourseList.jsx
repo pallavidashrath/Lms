@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import axios from 'axios';
 import { Link } from 'react-router-dom';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = '';
 
 const CourseList = () => {
   const [courses, setCourses] = useState([]);
